@@ -1,0 +1,210 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Primitive design tokens - raw, context-agnostic values",
+  "color": {
+    "blue": {
+      "50": {
+        "value": "#eff6ff",
+        "type": "color",
+        "description": "Lightest blue shade"
+      },
+      "100": {
+        "value": "#dbeafe", 
+        "type": "color",
+        "description": "Very light blue shade"
+      },
+      "200": {
+        "value": "#bfdbfe",
+        "type": "color", 
+        "description": "Light blue shade"
+      },
+      "300": {
+        "value": "#93c5fd",
+        "type": "color",
+        "description": "Medium light blue shade"
+      },
+      "400": {
+        "value": "#60a5fa",
+        "type": "color",
+        "description": "Medium blue shade"
+      },
+      "500": {
+        "value": "#3b82f6",
+        "type": "color",
+        "description": "Base blue shade"
+      },
+      "600": {
+        "value": "#2563eb",
+        "type": "color",
+        "description": "Medium dark blue shade"
+      },
+      "700": {
+        "value": "#1d4ed8",
+        "type": "color",
+        "description": "Dark blue shade"
+      },
+      "800": {
+        "value": "#1e40af",
+        "type": "color",
+        "description": "Very dark blue shade"
+      },
+      "900": {
+        "value": "#1e3a8a",
+        "type": "color",
+        "description": "Darkest blue shade"
+      }
+    },
+    "gray": {
+      "50": {
+        "value": "#f9fafb",
+        "type": "color",
+        "description": "Lightest gray shade"
+      },
+      "100": {
+        "value": "#f3f4f6",
+        "type": "color",
+        "description": "Very light gray shade"
+      },
+      "200": {
+        "value": "#e5e7eb",
+        "type": "color",
+        "description": "Light gray shade"
+      },
+      "300": {
+        "value": "#d1d5db",
+        "type": "color",
+        "description": "Medium light gray shade"
+      },
+      "400": {
+        "value": "#9ca3af",
+        "type": "color",
+        "description": "Medium gray shade"
+      },
+      "500": {
+        "value": "#6b7280",
+        "type": "color",
+        "description": "Base gray shade"
+      },
+      "600": {
+        "value": "#4b5563",
+        "type": "color",
+        "description": "Medium dark gray shade"
+      },
+      "700": {
+        "value": "#374151",
+        "type": "color",
+        "description": "Dark gray shade"
+      },
+      "800": {
+        "value": "#1f2937",
+        "type": "color",
+        "description": "Very dark gray shade"
+      },
+      "900": {
+        "value": "#111827",
+        "type": "color",
+        "description": "Darkest gray shade"
+      }
+    }
+  },
+  "spacing": {
+    "xs": {
+      "value": "4px",
+      "type": "dimension",
+      "description": "Extra small spacing unit"
+    },
+    "sm": {
+      "value": "8px", 
+      "type": "dimension",
+      "description": "Small spacing unit"
+    },
+    "md": {
+      "value": "16px",
+      "type": "dimension", 
+      "description": "Medium spacing unit"
+    },
+    "lg": {
+      "value": "24px",
+      "type": "dimension",
+      "description": "Large spacing unit"
+    },
+    "xl": {
+      "value": "32px",
+      "type": "dimension",
+      "description": "Extra large spacing unit"
+    },
+    "2xl": {
+      "value": "48px",
+      "type": "dimension",
+      "description": "2x extra large spacing unit"
+    }
+  },
+  "typography": {
+    "font-family": {
+      "primary": {
+        "value": "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif",
+        "type": "fontFamily",
+        "description": "Primary font stack for body text"
+      },
+      "mono": {
+        "value": "'SF Mono', 'Monaco', 'Inconsolata', monospace",
+        "type": "fontFamily",
+        "description": "Monospace font stack for code"
+      }
+    },
+    "font-weight": {
+      "regular": {
+        "value": "400",
+        "type": "fontWeight",
+        "description": "Regular font weight"
+      },
+      "medium": {
+        "value": "500",
+        "type": "fontWeight",
+        "description": "Medium font weight"
+      },
+      "semibold": {
+        "value": "600",
+        "type": "fontWeight",
+        "description": "Semi-bold font weight"
+      },
+      "bold": {
+        "value": "700",
+        "type": "fontWeight",
+        "description": "Bold font weight"
+      }
+    },
+    "font-size": {
+      "xs": {
+        "value": "12px",
+        "type": "dimension",
+        "description": "Extra small font size"
+      },
+      "sm": {
+        "value": "14px",
+        "type": "dimension",
+        "description": "Small font size"
+      },
+      "base": {
+        "value": "16px",
+        "type": "dimension",
+        "description": "Base font size"
+      },
+      "lg": {
+        "value": "18px",
+        "type": "dimension",
+        "description": "Large font size"
+      },
+      "xl": {
+        "value": "20px",
+        "type": "dimension",
+        "description": "Extra large font size"
+      },
+      "2xl": {
+        "value": "24px",
+        "type": "dimension",
+        "description": "2x extra large font size"
+      }
+    }
+  }
+}
