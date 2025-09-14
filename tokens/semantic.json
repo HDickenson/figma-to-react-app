@@ -1,0 +1,377 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Semantic design tokens - context and intent assignments",
+  "color": {
+    "background": {
+      "primary": {
+        "value": "{color.gray.50}",
+        "type": "color",
+        "description": "Primary background color for main content areas"
+      },
+      "secondary": {
+        "value": "{color.gray.100}",
+        "type": "color",
+        "description": "Secondary background color for subtle content areas"
+      },
+      "tertiary": {
+        "value": "{color.gray.200}",
+        "type": "color",
+        "description": "Tertiary background color for minimal emphasis"
+      },
+      "interactive": {
+        "value": "{color.blue.500}",
+        "type": "color",
+        "description": "Background color for interactive elements"
+      },
+      "interactive-hover": {
+        "value": "{color.blue.600}",
+        "type": "color",
+        "description": "Background color for interactive elements on hover"
+      },
+      "interactive-active": {
+        "value": "{color.blue.700}",
+        "type": "color",
+        "description": "Background color for interactive elements when active"
+      },
+      "disabled": {
+        "value": "{color.gray.100}",
+        "type": "color",
+        "description": "Background color for disabled elements"
+      },
+      "error": {
+        "value": "#fef2f2",
+        "type": "color",
+        "description": "Background color for error states"
+      },
+      "warning": {
+        "value": "#fefce8",
+        "type": "color",
+        "description": "Background color for warning states"
+      },
+      "success": {
+        "value": "#f0fdf4",
+        "type": "color",
+        "description": "Background color for success states"
+      }
+    },
+    "text": {
+      "primary": {
+        "value": "{color.gray.900}",
+        "type": "color",
+        "description": "Primary text color for body content"
+      },
+      "secondary": {
+        "value": "{color.gray.700}",
+        "type": "color",
+        "description": "Secondary text color for supporting content"
+      },
+      "tertiary": {
+        "value": "{color.gray.500}",
+        "type": "color",
+        "description": "Tertiary text color for subtle content"
+      },
+      "interactive": {
+        "value": "{color.blue.600}",
+        "type": "color",
+        "description": "Text color for interactive elements"
+      },
+      "interactive-hover": {
+        "value": "{color.blue.700}",
+        "type": "color",
+        "description": "Text color for interactive elements on hover"
+      },
+      "disabled": {
+        "value": "{color.gray.400}",
+        "type": "color",
+        "description": "Text color for disabled elements"
+      },
+      "error": {
+        "value": "#dc2626",
+        "type": "color",
+        "description": "Text color for error messages"
+      },
+      "warning": {
+        "value": "#d97706",
+        "type": "color",
+        "description": "Text color for warning messages"
+      },
+      "success": {
+        "value": "#16a34a",
+        "type": "color",
+        "description": "Text color for success messages"
+      }
+    },
+    "border": {
+      "primary": {
+        "value": "{color.gray.300}",
+        "type": "color",
+        "description": "Primary border color for standard elements"
+      },
+      "secondary": {
+        "value": "{color.gray.200}",
+        "type": "color",
+        "description": "Secondary border color for subtle elements"
+      },
+      "interactive": {
+        "value": "{color.blue.500}",
+        "type": "color",
+        "description": "Border color for interactive elements"
+      },
+      "interactive-focus": {
+        "value": "{color.blue.600}",
+        "type": "color",
+        "description": "Border color for focused interactive elements"
+      },
+      "disabled": {
+        "value": "{color.gray.200}",
+        "type": "color",
+        "description": "Border color for disabled elements"
+      },
+      "error": {
+        "value": "#dc2626",
+        "type": "color",
+        "description": "Border color for error states"
+      },
+      "warning": {
+        "value": "#d97706",
+        "type": "color",
+        "description": "Border color for warning states"
+      },
+      "success": {
+        "value": "#16a34a",
+        "type": "color",
+        "description": "Border color for success states"
+      }
+    }
+  },
+  "spacing": {
+    "component": {
+      "padding": {
+        "value": "{spacing.md}",
+        "type": "dimension",
+        "description": "Standard padding for components"
+      },
+      "padding-sm": {
+        "value": "{spacing.sm}",
+        "type": "dimension",
+        "description": "Small padding for compact components"
+      },
+      "padding-lg": {
+        "value": "{spacing.lg}",
+        "type": "dimension",
+        "description": "Large padding for spacious components"
+      },
+      "margin": {
+        "value": "{spacing.md}",
+        "type": "dimension",
+        "description": "Standard margin between components"
+      },
+      "gap": {
+        "value": "{spacing.sm}",
+        "type": "dimension",
+        "description": "Standard gap between related elements"
+      }
+    },
+    "layout": {
+      "container-padding": {
+        "value": "{spacing.lg}",
+        "type": "dimension",
+        "description": "Padding for main container elements"
+      },
+      "section-margin": {
+        "value": "{spacing.2xl}",
+        "type": "dimension",
+        "description": "Margin between major page sections"
+      },
+      "grid-gap": {
+        "value": "{spacing.lg}",
+        "type": "dimension",
+        "description": "Gap between grid items"
+      }
+    }
+  },
+  "typography": {
+    "heading": {
+      "h1": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.2xl}",
+          "fontWeight": "{typography.font-weight.bold}",
+          "lineHeight": "1.25"
+        },
+        "type": "typography",
+        "description": "Primary heading typography"
+      },
+      "h2": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.xl}",
+          "fontWeight": "{typography.font-weight.semibold}",
+          "lineHeight": "1.25"
+        },
+        "type": "typography",
+        "description": "Secondary heading typography"
+      },
+      "h3": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.lg}",
+          "fontWeight": "{typography.font-weight.semibold}",
+          "lineHeight": "1.25"
+        },
+        "type": "typography",
+        "description": "Tertiary heading typography"
+      },
+      "h4": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.base}",
+          "fontWeight": "{typography.font-weight.semibold}",
+          "lineHeight": "1.25"
+        },
+        "type": "typography",
+        "description": "Quaternary heading typography"
+      }
+    },
+    "body": {
+      "primary": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.base}",
+          "fontWeight": "{typography.font-weight.regular}",
+          "lineHeight": "1.5"
+        },
+        "type": "typography",
+        "description": "Primary body text typography"
+      },
+      "secondary": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.sm}",
+          "fontWeight": "{typography.font-weight.regular}",
+          "lineHeight": "1.5"
+        },
+        "type": "typography",
+        "description": "Secondary body text typography"
+      },
+      "small": {
+        "value": {
+          "fontFamily": "{typography.font-family.primary}",
+          "fontSize": "{typography.font-size.xs}",
+          "fontWeight": "{typography.font-weight.regular}",
+          "lineHeight": "1.5"
+        },
+        "type": "typography",
+        "description": "Small text typography for captions and fine print"
+      }
+    },
+    "code": {
+      "inline": {
+        "value": {
+          "fontFamily": "{typography.font-family.mono}",
+          "fontSize": "{typography.font-size.sm}",
+          "fontWeight": "{typography.font-weight.regular}",
+          "lineHeight": "1.5"
+        },
+        "type": "typography",
+        "description": "Inline code typography"
+      },
+      "block": {
+        "value": {
+          "fontFamily": "{typography.font-family.mono}",
+          "fontSize": "{typography.font-size.sm}",
+          "fontWeight": "{typography.font-weight.regular}",
+          "lineHeight": "1.6"
+        },
+        "type": "typography",
+        "description": "Code block typography"
+      }
+    }
+  },
+  "border": {
+    "interactive": {
+      "width": {
+        "value": "2px",
+        "type": "dimension",
+        "description": "Border width for interactive elements"
+      },
+      "radius": {
+        "value": "6px",
+        "type": "dimension",
+        "description": "Border radius for interactive elements"
+      }
+    },
+    "card": {
+      "width": {
+        "value": "1px",
+        "type": "dimension",
+        "description": "Border width for card elements"
+      },
+      "radius": {
+        "value": "8px",
+        "type": "dimension",
+        "description": "Border radius for card elements"
+      }
+    },
+    "input": {
+      "width": {
+        "value": "1px",
+        "type": "dimension",
+        "description": "Border width for input elements"
+      },
+      "radius": {
+        "value": "4px",
+        "type": "dimension",
+        "description": "Border radius for input elements"
+      }
+    }
+  },
+  "shadow": {
+    "elevation": {
+      "low": {
+        "value": {
+          "offsetX": "0px",
+          "offsetY": "1px",
+          "blur": "2px",
+          "spread": "0px",
+          "color": "rgba(0, 0, 0, 0.05)"
+        },
+        "type": "shadow",
+        "description": "Low elevation shadow for subtle depth"
+      },
+      "medium": {
+        "value": {
+          "offsetX": "0px",
+          "offsetY": "4px",
+          "blur": "6px",
+          "spread": "-1px",
+          "color": "rgba(0, 0, 0, 0.1)"
+        },
+        "type": "shadow",
+        "description": "Medium elevation shadow for moderate depth"
+      },
+      "high": {
+        "value": {
+          "offsetX": "0px",
+          "offsetY": "10px",
+          "blur": "15px",
+          "spread": "-3px",
+          "color": "rgba(0, 0, 0, 0.1)"
+        },
+        "type": "shadow",
+        "description": "High elevation shadow for prominent depth"
+      }
+    },
+    "focus": {
+      "value": {
+        "offsetX": "0px",
+        "offsetY": "0px",
+        "blur": "0px",
+        "spread": "3px",
+        "color": "rgba(59, 130, 246, 0.3)"
+      },
+      "type": "shadow",
+      "description": "Focus outline shadow for accessibility"
+    }
+  }
+}
